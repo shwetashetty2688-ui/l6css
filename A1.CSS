@@ -1,0 +1,17 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: gold;
+    padding: 30px;
+    min-height: 800px;
+}
+h1,h2 {color: blueviolet;}
+.top-bar {
+    position: fixed;
+    top: 0;
+    left:0;
+    right: 0;
+    background-color: aqua;
+    color: aliceblue;
+    padding: 14px 20px;
+    margin: 15px 0 8px;
+}
